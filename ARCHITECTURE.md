@@ -1,5 +1,8 @@
 # Twiggy Genie — System Architecture
 
+<img width="3612" height="6756" alt="vyshnaviteeguri-twiggy-genie-diagram" src="https://github.com/user-attachments/assets/c4808abc-805d-40e0-abab-d84bb2f06343" />
+
+
 ## High-Level Architecture
 
 ```mermaid
